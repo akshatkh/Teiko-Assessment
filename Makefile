@@ -12,4 +12,4 @@ pipeline:
 	$(PYTHON) run_pipeline.py
 
 dashboard:
-	$(PYTHON) -m streamlit run dashboard.py
+	STREAMLIT_BROWSER_GATHER_USAGE_STATS=false $(PYTHON) -m streamlit run dashboard.py

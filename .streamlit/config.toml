@@ -1,0 +1,5 @@
+# Disable usage stats / onboarding prompts (no need for email collection).
+# See: https://docs.streamlit.io/library/advanced-features/configuration
+
+[browser]
+gatherUsageStats = false
